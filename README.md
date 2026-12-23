@@ -12,6 +12,8 @@ I’ve spent more than 18 years troubleshooting communications systems, includin
 
 **When should Codex stop retrying?** I used a local MCP server to reproduce a reconnect bug on macOS. Codex kept sending the same credentials after a 401 or 403, but recovered on the next attempt after a temporary 503. I [shared the timings and suggested regression tests](https://github.com/openai/codex/issues/70258#issuecomment-8010727805) with the Codex team.
 
+[Try API Triage in your browser](https://gthomson16.github.io/api-triage/). Compare the two HTTP 429 examples to see when to wait and when to check your quota.
+
 ## [VeraDial on GitHub](https://github.com/VeraDial)
 
 Our [agent skill](https://github.com/VeraDial/veradial-agent-skill) shows how to connect an AI assistant to a business phone line, look up missed calls and troubleshoot authorization errors.
